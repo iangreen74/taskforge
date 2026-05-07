@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TaskForge</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>TaskForge</h1>
+  <div class="user-bar">
+    <span>{{ user.email }}</span>
+    <a href="{{ url_for('logout') }}">Log out</a>
+  </div>
+</header>
+<main>
+  <form id="new-task-form">
+    <input type="text" id="new-task-title" placeholder="What needs doing?" autofocus>
+    <button type="submit">Add</button>
+  </form>
+  <ul id="task-list"></ul>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
